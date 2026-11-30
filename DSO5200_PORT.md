@@ -57,6 +57,11 @@ recompilar.
 
 - **Canal MATH** (25-nov-2026): lo calcula el adaptador con `MathChannel` de la GUI (antes el hueco
   quedaba vacío). Funciona aunque CH1 o CH2 estén ocultos.
+- **Bases de tiempo rápidas** (30-nov-2026, núcleo `92ba70b` y `24abfbf`): a 20 y 50 µs/div los
+  tiempos salían 3,75 veces más largos (100 kHz se medía como 26,67 kHz) y la traza no llenaba la
+  pantalla. El aparato muestreaba a 125 MS/s y el núcleo creía que a 33,33. Ahora la tabla va de
+  125 MS/s a 5 kS/s con el muestreo medido, y cada base de tiempo llena la pantalla. Verificado con
+  el generador ESP32 (`../dso5200basic/docs/muestreo/README.md`): 100 kHz se mide como 100,0 kHz.
 - **Modo demo** (25-nov-2026): `--demoMode` o el botón del diálogo inicial usan el simulador de
   dso5200basic (`src/device/simulator.cpp`, compilado sin cambios en `dso5200core`).
 
