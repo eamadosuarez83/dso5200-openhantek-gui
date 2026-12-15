@@ -52,24 +52,28 @@
 <context>
     <name>Dso5200DsoControl</name>
     <message>
-        <location filename="../src/dso5200/dso5200dsocontrol.cpp" line="128"/>
-        <source>The DSO-5200/5200A has no live EEPROM calibration.</source>
+        <location filename="../src/dso5200/dso5200dsocontrol.cpp" line="47"/>
+        <source>DSO-5200: no se pudo abrir el dispositivo: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/dso5200/dso5200dsocontrol.cpp" line="491"/>
-        <source>Could not read channel limits from the oscilloscope: %1</source>
+        <location filename="../src/dso5200/dso5200dsocontrol.cpp" line="330"/>
+        <source>DSO-5200: GND por software (el aparato no tiene relé de masa): CH%1 se muestra en 0 V.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/dso5200/dso5200dsocontrol.cpp" line="527"/>
-        <location filename="../src/dso5200/dso5200dsocontrol.cpp" line="543"/>
-        <source>Reading sample data failed: %1</source>
+        <location filename="../src/dso5200/dso5200dsocontrol.cpp" line="339"/>
+        <source>DSO-5200: solo el modo de disparo AUTO está disponible en el núcleo.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/dso5200/dso5200dsocontrol.cpp" line="649"/>
-        <source>Could not read the capture state</source>
+        <location filename="../src/dso5200/dso5200dsocontrol.cpp" line="345"/>
+        <source>DSO-5200: el disparo solo puede venir de CH1 o CH2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/dso5200/dso5200dsocontrol.cpp" line="353"/>
+        <source>DSO-5200: disparo de CH2 por software (el aparato solo dispara desde CH1).</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -530,22 +534,21 @@
         <translation>Spara inställningar nu</translation>
     </message>
     <message>
-        <location filename="../src/configdialog/DsoConfigScopePage.cpp" line="87"/>
         <source>Scope has hardware modification for AC coupling (restart needed to apply the change)</source>
-        <translation>Oscilloskop har hårdvarumodifiering för AC-koppling (omstart krävs för att få effekt)</translation>
+        <translation type="vanished">Oscilloskop har hårdvarumodifiering för AC-koppling (omstart krävs för att få effekt)</translation>
     </message>
     <message>
-        <location filename="../src/configdialog/DsoConfigScopePage.cpp" line="89"/>
+        <location filename="../src/configdialog/DsoConfigScopePage.cpp" line="86"/>
         <source>Show tooltips for user interface (restart needed to apply the change)</source>
         <translation>Visa verktygstips för användargränssnittet (omstart krävs för att få effekt)</translation>
     </message>
     <message>
-        <location filename="../src/configdialog/DsoConfigScopePage.cpp" line="91"/>
+        <location filename="../src/configdialog/DsoConfigScopePage.cpp" line="88"/>
         <source>Use the international interface (restart needed to apply the change)</source>
         <translation>Använd det internationella gränssnittet (omstart krävs för att få effekt)</translation>
     </message>
     <message>
-        <location filename="../src/configdialog/DsoConfigScopePage.cpp" line="105"/>
+        <location filename="../src/configdialog/DsoConfigScopePage.cpp" line="97"/>
         <source>Configuration</source>
         <translation>Konfiguration</translation>
     </message>
@@ -576,17 +579,17 @@
 <context>
     <name>DsoSettingsScopeAnalysis</name>
     <message>
-        <location filename="../src/scopesettings.h" line="71"/>
+        <location filename="../src/scopesettings.h" line="68"/>
         <source>V</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/scopesettings.h" line="72"/>
+        <location filename="../src/scopesettings.h" line="69"/>
         <source>u</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/scopesettings.h" line="73"/>
+        <location filename="../src/scopesettings.h" line="70"/>
         <source>m</source>
         <translation></translation>
     </message>
@@ -594,7 +597,7 @@
 <context>
     <name>DsoWidget</name>
     <message>
-        <location filename="../src/dsowidget.cpp" line="965"/>
+        <location filename="../src/dsowidget.cpp" line="959"/>
         <source>TR</source>
         <translation>TR</translation>
     </message>
@@ -683,11 +686,6 @@
         <translation>på skärm</translation>
     </message>
     <message>
-        <location filename="../src/dsowidget.cpp" line="957"/>
-        <source>&lt;b&gt; OFFSET CALIBRATION &lt;/b&gt;</source>
-        <translation></translation>
-    </message>
-    <message>
         <source>%L1%</source>
         <translation type="vanished">%L1%</translation>
     </message>
@@ -706,12 +704,12 @@
         <translation type="vanished"> på skärm</translation>
     </message>
     <message>
-        <location filename="../src/dsowidget.cpp" line="1014"/>
+        <location filename="../src/dsowidget.cpp" line="1008"/>
         <source>pp</source>
         <translation>pp</translation>
     </message>
     <message>
-        <location filename="../src/dsowidget.cpp" line="1020"/>
+        <location filename="../src/dsowidget.cpp" line="1014"/>
         <source>rms</source>
         <translation>rms</translation>
     </message>
@@ -772,9 +770,8 @@
 <context>
     <name>HantekDsoControl</name>
     <message>
-        <location filename="../src/hantekdso/hantekdsocontrol.cpp" line="662"/>
         <source>Couldn&apos;t get calibration data from oscilloscope&apos;s EEPROM. Use a config file for calibration!</source>
-        <translation>Kunde inte hämta kalibreringsdata från oscilloskopets EEPROM. Använd en konfigurationsfil för kalibrering!</translation>
+        <translation type="vanished">Kunde inte hämta kalibreringsdata från oscilloskopets EEPROM. Använd en konfigurationsfil för kalibrering!</translation>
     </message>
 </context>
 <context>
@@ -820,14 +817,12 @@
         <translation>Välj signal över tid eller XY-display</translation>
     </message>
     <message>
-        <location filename="../src/docks/HorizontalDock.cpp" line="62"/>
         <source>Calibration out</source>
-        <translation>Kalibrering ut</translation>
+        <translation type="vanished">Kalibrering ut</translation>
     </message>
     <message>
-        <location filename="../src/docks/HorizontalDock.cpp" line="67"/>
         <source>Select the frequency of the calibration output, scroll for fast change</source>
-        <translation>Välj kalibreringsfrekvens, bläddra för snabb ändring</translation>
+        <translation type="vanished">Välj kalibreringsfrekvens, bläddra för snabb ändring</translation>
     </message>
 </context>
 <context>
@@ -898,17 +893,17 @@
         <translation>&amp;Oscilloskop</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="63"/>
+        <location filename="../src/mainwindow.ui" line="59"/>
         <source>&amp;Help</source>
         <translation>&amp;Hjälp</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="74"/>
+        <location filename="../src/mainwindow.ui" line="68"/>
         <source>&amp;Export</source>
         <translation>&amp;Exportera</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="86"/>
+        <location filename="../src/mainwindow.ui" line="80"/>
         <source>toolBar</source>
         <translation>verktygsFält</translation>
     </message>
@@ -917,7 +912,7 @@
         <translation type="vanished">&amp;Öppna inställningar ..</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="107"/>
+        <location filename="../src/mainwindow.ui" line="101"/>
         <source>Ctrl+O</source>
         <translation>Ctrl+O</translation>
     </message>
@@ -926,7 +921,7 @@
         <translation type="vanished">&amp;Spara inställningar</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="115"/>
+        <location filename="../src/mainwindow.ui" line="109"/>
         <source>Ctrl+S</source>
         <translation>Ctrl+S</translation>
     </message>
@@ -935,114 +930,102 @@
         <translation type="vanished">Spara inställningar s&amp;om ..</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="104"/>
+        <location filename="../src/mainwindow.ui" line="98"/>
         <source>&amp;Open Settings ..</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="112"/>
+        <location filename="../src/mainwindow.ui" line="106"/>
         <source>&amp;Save Settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="120"/>
+        <location filename="../src/mainwindow.ui" line="114"/>
         <source>Save Settings &amp;As ..</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="125"/>
+        <location filename="../src/mainwindow.ui" line="119"/>
         <source>&amp;Exit</source>
         <translation>&amp;Avsluta</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="128"/>
+        <location filename="../src/mainwindow.ui" line="122"/>
         <source>Ctrl+Q</source>
         <translation>Ctrl+Q</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="136"/>
+        <location filename="../src/mainwindow.ui" line="130"/>
         <source>S&amp;ampling</source>
         <translation>S&amp;ampling</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="139"/>
+        <location filename="../src/mainwindow.ui" line="133"/>
         <source>Space</source>
         <translation>Blanksteg</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="147"/>
+        <location filename="../src/mainwindow.ui" line="141"/>
         <source>&amp;Refresh</source>
         <translation>&amp;Uppdatera</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="155"/>
+        <location filename="../src/mainwindow.ui" line="149"/>
         <source>&amp;Phosphor</source>
         <translation>&amp;Fosfor</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="163"/>
+        <location filename="../src/mainwindow.ui" line="157"/>
         <source>&amp;Histogram</source>
         <translation>&amp;Histogram</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="171"/>
+        <location filename="../src/mainwindow.ui" line="165"/>
         <source>&amp;Zoom</source>
         <translation>&amp;Zooma</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="179"/>
+        <location filename="../src/mainwindow.ui" line="173"/>
         <source>&amp;Measure</source>
         <translation>&amp;Mät</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="184"/>
+        <location filename="../src/mainwindow.ui" line="178"/>
         <source>Docking windows</source>
         <translation>Docka fönster</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="189"/>
+        <location filename="../src/mainwindow.ui" line="183"/>
         <source>Toolbars</source>
         <translation>Verktygsfält</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="194"/>
+        <location filename="../src/mainwindow.ui" line="188"/>
         <source>&amp;User Manual</source>
         <translation>&amp;Användarmanual</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="199"/>
+        <location filename="../src/mainwindow.ui" line="193"/>
         <source>&amp;About ..</source>
         <translation>&amp;Om ..</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="204"/>
+        <location filename="../src/mainwindow.ui" line="198"/>
         <source>About &amp;Qt..</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="209"/>
+        <location filename="../src/mainwindow.ui" line="203"/>
         <source>&amp;Settings ..</source>
         <translation>&amp;Inställningar ..</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="217"/>
-        <source>Calibrate &amp;Offset</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/mainwindow.ui" line="225"/>
         <source>&amp;Manual command</source>
-        <translation>&amp;Manuellt kommando</translation>
+        <translation type="vanished">&amp;Manuellt kommando</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.ui" line="230"/>
         <source>AC &amp;Modification</source>
-        <translation>AC-&amp;modifiering</translation>
-    </message>
-    <message>
-        <location filename="../src/mainwindow.ui" line="235"/>
-        <source>&amp;Frequency Generator Modification</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">AC-&amp;modifiering</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="74"/>
@@ -1085,17 +1068,15 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="136"/>
         <source>OpenHantek6022 (%1) - Device %2 (FW%3)</source>
-        <translation>OpenHantek6022 (%1) - Enhet %2 (FW%3)</translation>
+        <translation type="vanished">OpenHantek6022 (%1) - Enhet %2 (FW%3)</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="139"/>
         <source>OpenHantek6022 (%1) - </source>
-        <translation>OpenHantek6022 (%1) -</translation>
+        <translation type="vanished">OpenHantek6022 (%1) -</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="139"/>
+        <location filename="../src/mainwindow.cpp" line="130"/>
         <source>Demo Mode</source>
         <translation>Demoläge</translation>
     </message>
@@ -1122,32 +1103,21 @@
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="118"/>
-        <location filename="../src/mainwindow.cpp" line="258"/>
-        <source>Short-circuit both inputs and slowly select all voltage gain settings</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/mainwindow.cpp" line="120"/>
-        <source>Send low level commands directly to the scope: &apos;CC XX XX&apos;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/mainwindow.cpp" line="122"/>
         <source>Read the fine manual</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="129"/>
+        <location filename="../src/mainwindow.cpp" line="120"/>
         <source>Show info about the scope&apos;s HW and SW</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="145"/>
+        <location filename="../src/mainwindow.cpp" line="136"/>
         <source>&amp;Screenshot</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="150"/>
+        <location filename="../src/mainwindow.cpp" line="141"/>
         <source>&amp;Hardcopy</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1166,207 +1136,201 @@
         <translation>Avsluta programmet</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="124"/>
-        <source>Documentation how to add HW for AC coupled inputs</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/mainwindow.cpp" line="127"/>
-        <source>Documentation how to get jitter-free calibration frequency output</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/mainwindow.cpp" line="131"/>
+        <location filename="../src/mainwindow.cpp" line="122"/>
         <source>Show info about Qt</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="146"/>
+        <location filename="../src/mainwindow.cpp" line="127"/>
+        <source>OpenHantek DSO-5200 (%1) - Device %2 (FW%3)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="130"/>
+        <source>OpenHantek DSO-5200 (%1) - </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="137"/>
         <source>Make an immediate screenshot of the program window and save it into the current directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="151"/>
+        <location filename="../src/mainwindow.cpp" line="142"/>
         <source>Make an immediate (printable) hardcopy of the display and save it into the current directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="160"/>
+        <location filename="../src/mainwindow.cpp" line="151"/>
         <source>Save Screenshot As ..</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="161"/>
+        <location filename="../src/mainwindow.cpp" line="152"/>
         <source>Make a screenshot of the program window and define the storage location</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="165"/>
+        <location filename="../src/mainwindow.cpp" line="156"/>
         <source>Save Hardcopy As ..</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="166"/>
+        <location filename="../src/mainwindow.cpp" line="157"/>
         <source>Make a (printable) hardcopy of the display and define the storage location</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="173"/>
+        <location filename="../src/mainwindow.cpp" line="164"/>
         <source>&amp;Print Screen ..</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="174"/>
+        <location filename="../src/mainwindow.cpp" line="165"/>
         <source>Send the hardcopy to a printer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="185"/>
+        <location filename="../src/mainwindow.cpp" line="176"/>
         <source>Export captured data in %1 format for further processing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="257"/>
-        <source>Calibrate Offset</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/mainwindow.cpp" line="286"/>
         <source>Invalid command</source>
-        <translation>Ogiltigt kommando</translation>
+        <translation type="vanished">Ogiltigt kommando</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="398"/>
+        <location filename="../src/mainwindow.cpp" line="332"/>
         <source>Stop</source>
         <translation>Stopp</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="399"/>
+        <location filename="../src/mainwindow.cpp" line="333"/>
         <source>Stop the oscilloscope</source>
         <translation>Stoppa oscilloskopet</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="402"/>
-        <location filename="../src/mainwindow.cpp" line="604"/>
+        <location filename="../src/mainwindow.cpp" line="336"/>
+        <location filename="../src/mainwindow.cpp" line="529"/>
         <source>Start</source>
         <translation>Start</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="403"/>
+        <location filename="../src/mainwindow.cpp" line="337"/>
         <source>Start the oscilloscope</source>
         <translation>Starta oscilloskopet</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="424"/>
+        <location filename="../src/mainwindow.cpp" line="358"/>
         <source>Open file</source>
         <translation>Öppna fil</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="424"/>
-        <location filename="../src/mainwindow.cpp" line="449"/>
+        <location filename="../src/mainwindow.cpp" line="358"/>
+        <location filename="../src/mainwindow.cpp" line="383"/>
         <source>Settings (*.conf)</source>
         <translation>Inställningar (*.conf)</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="449"/>
+        <location filename="../src/mainwindow.cpp" line="383"/>
         <source>Save settings</source>
         <translation>Spara inställningar</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="475"/>
+        <location filename="../src/mainwindow.cpp" line="409"/>
         <source>Disable fading of previous graphs</source>
         <translation>Inaktivera uttoning av föregående grafer</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="477"/>
+        <location filename="../src/mainwindow.cpp" line="411"/>
         <source>Enable fading of previous graphs</source>
         <translation>Aktivera uttoning av föregående grafer</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="485"/>
+        <location filename="../src/mainwindow.cpp" line="419"/>
         <source>Hide histogram</source>
         <translation>Göm histogram</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="487"/>
+        <location filename="../src/mainwindow.cpp" line="421"/>
         <source>Show histogram</source>
         <translation>Visa histogram</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="496"/>
+        <location filename="../src/mainwindow.cpp" line="430"/>
         <source>Hide magnified scope</source>
         <translation>Göm förstorat oscilloskop</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="498"/>
+        <location filename="../src/mainwindow.cpp" line="432"/>
         <source>Show magnified scope</source>
         <translation>Visa förstorat oscilloskop</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="508"/>
+        <location filename="../src/mainwindow.cpp" line="442"/>
         <source>Hide measurements</source>
         <translation>Göm mätningar</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="510"/>
+        <location filename="../src/mainwindow.cpp" line="444"/>
         <source>Show measurements</source>
         <translation>Visa mätningar</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="525"/>
+        <location filename="../src/mainwindow.cpp" line="454"/>
         <source>&lt;p&gt;Demo Mode&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="526"/>
+        <location filename="../src/mainwindow.cpp" line="455"/>
         <source>&lt;p&gt;Device: %1 (%2), FW%3&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="532"/>
-        <source>&lt;p&gt;Open source software for Hantek6022 USB oscilloscopes&lt;/p&gt;&lt;p&gt;Maintainer: Martin Homuth-Rosemann&lt;/p&gt;&lt;p&gt;Copyright &amp;copy; 2010, 2011 Oliver Haag&lt;/p&gt;&lt;p&gt;Copyright &amp;copy; 2012-%1 OpenHantek community&lt;br/&gt;&lt;a href=&apos;https://github.com/OpenHantek&apos;&gt;https://github.com/OpenHantek&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Open source firmware copyright &amp;copy; 2019-%1 Martin Homuth-Rosemann&lt;br/&gt;&lt;a href=&apos;https://github.com/Ho-Ro/Hantek6022API&apos;&gt;https://github.com/Ho-Ro/Hantek6022API&lt;/a&gt;&lt;/p&gt;</source>
+        <location filename="../src/mainwindow.cpp" line="461"/>
+        <source>&lt;p&gt;Open source software for the Hantek DSO-5200/5200A USB oscilloscope&lt;/p&gt;&lt;p&gt;Based on OpenHantek6022 (maintainer: Martin Homuth-Rosemann)&lt;/p&gt;&lt;p&gt;Copyright &amp;copy; 2010, 2011 Oliver Haag&lt;/p&gt;&lt;p&gt;Copyright &amp;copy; 2012-%1 OpenHantek community&lt;br/&gt;&lt;a href=&apos;https://github.com/OpenHantek&apos;&gt;https://github.com/OpenHantek&lt;/a&gt;&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="543"/>
+        <location filename="../src/mainwindow.cpp" line="470"/>
         <source>&lt;p&gt;Graphic: %1 - GLSL version %2&lt;/p&gt;&lt;p&gt;Qt version: %3&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="547"/>
+        <location filename="../src/mainwindow.cpp" line="474"/>
         <source>&lt;p&gt;Running since %1 seconds.&lt;/p&gt;</source>
         <translation>&lt;p&gt;Kör sedan %1 sekunder.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="582"/>
+        <location filename="../src/mainwindow.cpp" line="509"/>
         <source>%1: %2</source>
         <translation>%1: %2</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="605"/>
+        <location filename="../src/mainwindow.cpp" line="530"/>
         <source>Oscilloscope unavailable</source>
         <translation>Oscilloskopet är inte tillgängligt</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="657"/>
+        <location filename="../src/mainwindow.cpp" line="575"/>
         <source>yyyy-MM-dd hh:mm:ss</source>
         <translation>yyyy-MM-dd hh:mm:ss</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="658"/>
+        <location filename="../src/mainwindow.cpp" line="576"/>
         <source>yyyyMMdd_hhmmss</source>
         <translation>yyyyMMDd_hhmmss</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="692"/>
-        <location filename="../src/mainwindow.cpp" line="706"/>
+        <location filename="../src/mainwindow.cpp" line="610"/>
+        <location filename="../src/mainwindow.cpp" line="624"/>
         <source>Write error
 %1</source>
         <translation>Skrivfel
 %1</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="696"/>
+        <location filename="../src/mainwindow.cpp" line="614"/>
         <source>Save Screenshot</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1375,12 +1339,12 @@
         <translation type="vanished">Fel</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="695"/>
+        <location filename="../src/mainwindow.cpp" line="613"/>
         <source>Image (*.png *.jpg)</source>
         <translation>Bild (*.png *.jpg)</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="695"/>
+        <location filename="../src/mainwindow.cpp" line="613"/>
         <source>Portable Document Format (*.pdf)</source>
         <translation>Portable Document Format (*.pdf)</translation>
     </message>
@@ -1389,7 +1353,7 @@
         <translation type="vanished">Spara skärmbild</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="729"/>
+        <location filename="../src/mainwindow.cpp" line="647"/>
         <source>Print oscillograph</source>
         <translation>Skriv ut oscillograf</translation>
     </message>
@@ -1932,25 +1896,23 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/selectdevice/deviceslistmodel.cpp" line="23"/>
         <source>Devicename</source>
-        <translation>Enhetsnamn</translation>
+        <translation type="vanished">Enhetsnamn</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/deviceslistmodel.cpp" line="25"/>
         <source>Status</source>
-        <translation>Status</translation>
+        <translation type="vanished">Status</translation>
     </message>
 </context>
 <context>
     <name>ScopeDevice</name>
     <message>
-        <location filename="../src/usb/scopedevice.cpp" line="72"/>
+        <location filename="../src/usb/scopedevice.cpp" line="79"/>
         <source>Couldn&apos;t open device: device is no longer available</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/usb/scopedevice.cpp" line="85"/>
+        <location filename="../src/usb/scopedevice.cpp" line="92"/>
         <source>Couldn&apos;t open device: %1</source>
         <translation>Kunde inte öppna enhet: %1</translation>
     </message>
@@ -1958,23 +1920,25 @@
 <context>
     <name>SelectSupportedDevice</name>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.ui" line="14"/>
         <source>Select device</source>
-        <translation>Välj enhet</translation>
+        <translation type="vanished">Välj enhet</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.ui" line="68"/>
         <source>Devices:</source>
-        <translation>Enheter:</translation>
+        <translation type="vanished">Enheter:</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.ui" line="39"/>
-        <location filename="../src/selectdevice/selectsupporteddevice.ui" line="52"/>
+        <location filename="../src/selectdevice/selectsupporteddevice.ui" line="14"/>
+        <source>DSO-5200</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/selectdevice/selectsupporteddevice.ui" line="36"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="23"/>
+        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="52"/>
         <source>Demo Mode</source>
         <translation>Demoläge</translation>
     </message>
@@ -1983,22 +1947,19 @@
         <translation type="vanished">&lt;p&gt;&lt;br/&gt;&lt;b&gt;Enheten är redo att användas.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Se &lt;a href=&apos;https://github.com/OpenHantek/OpenHantek6022/blob/main/docs/OpenHantek6022_User_Manual.pdf&apos;&gt;användarmanualen&lt;/a&gt; för säker användning.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="61"/>
         <source>&lt;p&gt;&lt;br/&gt;&lt;b&gt;The device is ready for use.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Please observe the &lt;a href=&apos;%1&apos;&gt;user manual&lt;/a&gt; for safe operation.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;br/&gt;&lt;b&gt;Enheten är redo att användas.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Se &lt;a href=&apos;%1&apos;&gt;användarmanualen&lt;/a&gt; för säker användning.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;&lt;br/&gt;&lt;b&gt;Enheten är redo att användas.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Se &lt;a href=&apos;%1&apos;&gt;användarmanualen&lt;/a&gt; för säker användning.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="66"/>
         <source>&lt;p&gt;OpenHantek6022 is searching for compatible devices ...&lt;/p&gt;&lt;p&gt;&lt;img align=&apos;right&apos; height=&apos;150&apos; src=&apos;:/switch_6022BL.png&apos;&gt;Don&apos;t forget to switch your device into oscilloscope mode if it has multiple modes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;OpenHantek6022 söker efter kompatibla enheter ...&lt;/p&gt;&lt;p&gt;&lt;img align=&apos;right&apos; height=&apos;150&apos; src=&apos;:/switch_6022BL.png&apos;&gt;Glöm inte att slå om din enhet till oscilloskopsläge om den har flera lägen.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;OpenHantek6022 söker efter kompatibla enheter ...&lt;/p&gt;&lt;p&gt;&lt;img align=&apos;right&apos; height=&apos;150&apos; src=&apos;:/switch_6022BL.png&apos;&gt;Glöm inte att slå om din enhet till oscilloskopsläge om den har flera lägen.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="70"/>
         <source>&lt;p&gt;Please make sure you have installed the windows usb driver correctly&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Säkerställ att du har installerat Windows usb-drivrutin korrekt&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Säkerställ att du har installerat Windows usb-drivrutin korrekt&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="75"/>
+        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="97"/>
         <source>&lt;p&gt;Please make sure you have copied the udev rules file to&lt;br/&gt;&lt;b&gt;%1&lt;/b&gt; or&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;for correct USB access permissions.&lt;/p&gt;</source>
         <translation>&lt;p&gt;Säkerställ att du har kopierat udev-regelfilen till&lt;br/&gt;&lt;b&gt;%1&lt;/b&gt; eller&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt; för korrekta USB-åtkomsträttigheter.&lt;/p&gt;</translation>
     </message>
@@ -2007,22 +1968,36 @@
         <translation type="vanished">&lt;p&gt;Besök webbplatsen för &lt;a href=&apos;https://github.com/OpenHantek/OpenHantek6022/blob/main/docs/build.md&apos;&gt;bygg- och körinstruktioner&lt;/a&gt; för hjälp.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="81"/>
+        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="84"/>
+        <source>&lt;p&gt;&lt;br/&gt;&lt;b&gt;%1 is ready for use.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Please observe the &lt;a href=&apos;%2&apos;&gt;user manual&lt;/a&gt; for safe operation.&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="87"/>
+        <source>&lt;p&gt;Uploading the firmware to the %1 ...&lt;/p&gt;&lt;p&gt;&lt;b&gt;If the upload takes more than 30 s, please close this window &lt;br/&gt;and restart the program!&lt;/b&gt;&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="91"/>
+        <source>&lt;p&gt;Searching for a DSO-5200/5200A ...&lt;/p&gt;&lt;p&gt;Check that the oscilloscope is switched on and its USB cable is connected.&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="103"/>
         <source>&lt;hr/&gt;&lt;p&gt;Even without a device you can explore the program&apos;s function. Just press the &lt;b&gt;Demo Mode&lt;/b&gt; button below.&lt;/p&gt;</source>
         <translation>&lt;hr/&gt;&lt;p&gt;Även utan en enhet kan du utforska programmets funktioner. Tryck bara på knappen &lt;b&gt;Demoäge&lt;/b&gt; nedan.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="96"/>
         <source>&lt;p&gt;Upload in progress ...&lt;/p&gt;&lt;p&gt;&lt;b&gt;If the upload takes more than 30 s, please close this window &lt;br/&gt;and restart the program!&lt;/b&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Uppsändning pågår ...&lt;/p&gt;&lt;p&gt;&lt;b&gt;Om sändningn tar mer än 30s, stäng detta fönster &lt;br/&gt;och starta om programmet!&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Uppsändning pågår ...&lt;/p&gt;&lt;p&gt;&lt;b&gt;Om sändningn tar mer än 30s, stäng detta fönster &lt;br/&gt;och starta om programmet!&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="100"/>
+        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="131"/>
         <source>&lt;p&gt;&lt;br/&gt;&lt;b&gt;Connection failed!&lt;/b&gt;&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;br/&gt;&lt;b&gt;Anslutning misslyckades!&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="165"/>
+        <location filename="../src/selectdevice/selectsupporteddevice.cpp" line="151"/>
         <source>Can&apos;t initialize USB: %1</source>
         <translation>Kan inte initialisera USB: %1</translation>
     </message>
@@ -2067,59 +2042,58 @@
         <translation>KAN%1</translation>
     </message>
     <message>
-        <location filename="../src/docks/TriggerDock.cpp" line="31"/>
         <source>MATH</source>
-        <translation>MATTE</translation>
+        <translation type="vanished">MATTE</translation>
     </message>
     <message>
-        <location filename="../src/docks/TriggerDock.cpp" line="33"/>
         <source>HF</source>
-        <translation>HF</translation>
+        <translation type="vanished">HF</translation>
     </message>
     <message>
-        <location filename="../src/docks/TriggerDock.cpp" line="33"/>
         <source>Normal</source>
-        <translation>Normal</translation>
+        <translation type="vanished">Normal</translation>
+    </message>
+    <message>
+        <source>LF</source>
+        <translation type="vanished">LF</translation>
     </message>
     <message>
         <location filename="../src/docks/TriggerDock.cpp" line="33"/>
-        <source>LF</source>
-        <translation>LF</translation>
-    </message>
-    <message>
-        <location filename="../src/docks/TriggerDock.cpp" line="36"/>
         <source>Mode</source>
         <translation>Läge</translation>
     </message>
     <message>
-        <location filename="../src/docks/TriggerDock.cpp" line="39"/>
+        <location filename="../src/docks/TriggerDock.cpp" line="36"/>
         <source>Select the trigger mode</source>
         <translation>Välj utlösningsläge</translation>
     </message>
     <message>
-        <location filename="../src/docks/TriggerDock.cpp" line="43"/>
+        <location filename="../src/docks/TriggerDock.cpp" line="40"/>
         <source>Slope</source>
         <translation>Flank</translation>
     </message>
     <message>
-        <location filename="../src/docks/TriggerDock.cpp" line="46"/>
+        <location filename="../src/docks/TriggerDock.cpp" line="43"/>
         <source>Select positive, negative or both (alternating) slopes</source>
         <translation>Välj positiv, negativ eller båda (alternerande) lutningar</translation>
     </message>
     <message>
-        <location filename="../src/docks/TriggerDock.cpp" line="50"/>
+        <location filename="../src/docks/TriggerDock.cpp" line="47"/>
         <source>Source</source>
         <translation>Källa</translation>
     </message>
     <message>
-        <location filename="../src/docks/TriggerDock.cpp" line="53"/>
-        <source>Select the trigger channel (CH1, CH2, or MATH)</source>
-        <translation>Välj utlösarkanal (CH1, CH2 eller MATH)</translation>
+        <location filename="../src/docks/TriggerDock.cpp" line="50"/>
+        <source>Select the trigger channel (CH1 by hardware, CH2 by software)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/docks/TriggerDock.cpp" line="57"/>
+        <source>Select the trigger channel (CH1, CH2, or MATH)</source>
+        <translation type="vanished">Välj utlösarkanal (CH1, CH2 eller MATH)</translation>
+    </message>
+    <message>
         <source>Trigger on fast, normal, or slow signals</source>
-        <translation>Trigger på snabba, normala eller långsamma signaler</translation>
+        <translation type="vanished">Trigger på snabba, normala eller långsamma signaler</translation>
     </message>
 </context>
 <context>
@@ -2173,98 +2147,98 @@
 <context>
     <name>main</name>
     <message>
-        <location filename="../src/main.cpp" line="132"/>
-        <location filename="../src/main.cpp" line="173"/>
+        <location filename="../src/main.cpp" line="131"/>
+        <location filename="../src/main.cpp" line="172"/>
         <source>Show the international interface, do not translate</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="156"/>
+        <location filename="../src/main.cpp" line="155"/>
         <source>Load config file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="157"/>
+        <location filename="../src/main.cpp" line="156"/>
         <source>File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="160"/>
+        <location filename="../src/main.cpp" line="159"/>
         <source>Demo mode without scope HW</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="163"/>
+        <location filename="../src/main.cpp" line="162"/>
         <source>Use OpenGL ES instead of OpenGL</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="165"/>
+        <location filename="../src/main.cpp" line="164"/>
         <source>Do not connect automatically</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="168"/>
+        <location filename="../src/main.cpp" line="167"/>
         <source>Force OpenGL SL version 1.20</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="170"/>
+        <location filename="../src/main.cpp" line="169"/>
         <source>Force OpenGL SL version 1.50</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="175"/>
+        <location filename="../src/main.cpp" line="174"/>
         <source>Define the system font</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="176"/>
+        <location filename="../src/main.cpp" line="175"/>
         <source>Font</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="180"/>
+        <location filename="../src/main.cpp" line="179"/>
         <source>Set the font size (default = %1, 0: automatic from dpi)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="182"/>
+        <location filename="../src/main.cpp" line="181"/>
         <source>Size</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="186"/>
+        <location filename="../src/main.cpp" line="185"/>
         <source>Set the font weight (default = %1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="188"/>
+        <location filename="../src/main.cpp" line="187"/>
         <source>Weight</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="191"/>
+        <location filename="../src/main.cpp" line="190"/>
         <source>Set the font condensed value (default = %1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="192"/>
+        <location filename="../src/main.cpp" line="191"/>
         <source>Condensed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="195"/>
+        <location filename="../src/main.cpp" line="194"/>
         <source>Reset persistent settings, start with default</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="198"/>
+        <location filename="../src/main.cpp" line="197"/>
         <source>Verbose tracing of program startup, ui and processing steps</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="199"/>
+        <location filename="../src/main.cpp" line="198"/>
         <source>Level</source>
         <translation type="unfinished"></translation>
     </message>

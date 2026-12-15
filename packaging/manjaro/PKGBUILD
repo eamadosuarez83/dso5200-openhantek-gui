@@ -6,7 +6,7 @@
 # Ver README.md en esta carpeta.
 
 pkgname=dso5200-openhantek
-pkgver=r0
+pkgver=r1268.17dc8e8.b24abfbf
 pkgrel=1
 pkgdesc="Software de osciloscopio para el Hantek DSO-5200/5200A: GUI (fork de OpenHantek6022) y CLI dso5200basic"
 arch=('x86_64')
